@@ -1,0 +1,7 @@
+{
+  "name": "KidFit AI Studio V3",
+  "description": "Upload a photo of your child and try on different outfits instantly using AI. See how school clothes, party wear, or everyday outfits look before you buy.",
+  "requestFramePermissions": ["camera"],
+  "prompt": "",
+  "majorCapabilities": []
+}
